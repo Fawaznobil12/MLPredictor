@@ -1,1 +1,1 @@
-print("ML Predictor Initialized")
+print('Model initialization...')
